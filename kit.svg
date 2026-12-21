@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" width="1200" height="510" font-family="Arial, sans-serif">
+<defs>
+<linearGradient id="shell" x2=".4" y2="1"><stop stop-color="#455469"/><stop offset="1" stop-color="#192234"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#38475b"/></pattern>
+</defs>
+<rect width="1200" height="510" rx="24" fill="#0c1423"/>
+<rect width="1200" height="510" rx="24" fill="url(#dots)"/>
+<g fill="#8df5c0" font-weight="bold" font-size="18" letter-spacing="4"><text x="60" y="78">ROBOCOACH</text>
+<path d="M60 101h63" stroke="#8df5c0" stroke-width="4"/></g>
+<text x="54" y="219" fill="white" font-size="86" letter-spacing="-4" font-weight="bold">EZ Connect</text>
+<g fill="#c9d8e9" font-size="29"><text x="60" y="285">One practice hub.</text><text x="60" y="326">Four numbered receivers.</text></g>
+<text x="60" y="453" fill="#93a7be" font-size="18" letter-spacing="3">CONCEPT   /   REV 01</text>
+<g transform="translate(650 50)">
+<rect y="15" width="405" height="228" rx="35" fill="#040916"/>
+<rect width="405" height="228" rx="35" fill="url(#shell)" stroke="#77889e" stroke-width="2"/>
+<rect x="26" y="24" width="353" height="112" rx="17" fill="#070e19"/>
+<text x="48" y="99" font-size="62" font-family="monospace" fill="#8df5c0">01:00</text>
+<text x="275" y="68" fill="#ffffff" font-size="17" letter-spacing="2">DRIVER</text>
+<path stroke="#ff7476" stroke-width="9" d="M274 99h14m8 0h14"/><path stroke="#64b7ff" stroke-width="9" d="M318 99h14m8 0h14"/>
+<rect x="28" y="155" width="141" height="50" rx="25" fill="#11192a"/>
+<rect x="184" y="155" width="193" height="50" rx="25" fill="#8df5c0"/>
+<g font-weight="bold" font-size="17" text-anchor="middle"><text x="98" y="186" fill="white">MODE</text><text x="280" y="186" fill="#0c1423">START / STOP</text></g></g>
+<g transform="translate(596 336)">
+<rect x="21" y="62" width="64" height="56" rx="6" fill="#9daeb9"/>
+<path stroke="#f9ce81" stroke-width="4" d="M29 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M36 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M43 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M50 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M57 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M64 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M71 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M78 94v22"/>
+<rect y="8" width="106" height="84" rx="17" fill="#050912"/>
+<rect width="106" height="84" rx="17" fill="url(#shell)" stroke="#647189"/>
+<rect x="18" y="14" width="70" height="6" rx="3" fill="#ff7476"/>
+<text x="53" y="63" font-weight="bold" font-size="40" text-anchor="middle" fill="white">01</text></g>
+<g transform="translate(732 336)">
+<rect x="21" y="62" width="64" height="56" rx="6" fill="#9daeb9"/>
+<path stroke="#f9ce81" stroke-width="4" d="M29 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M36 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M43 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M50 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M57 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M64 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M71 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M78 94v22"/>
+<rect y="8" width="106" height="84" rx="17" fill="#050912"/>
+<rect width="106" height="84" rx="17" fill="url(#shell)" stroke="#647189"/>
+<rect x="18" y="14" width="70" height="6" rx="3" fill="#ff7476"/>
+<text x="53" y="63" font-weight="bold" font-size="40" text-anchor="middle" fill="white">02</text></g>
+<g transform="translate(868 336)">
+<rect x="21" y="62" width="64" height="56" rx="6" fill="#9daeb9"/>
+<path stroke="#f9ce81" stroke-width="4" d="M29 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M36 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M43 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M50 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M57 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M64 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M71 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M78 94v22"/>
+<rect y="8" width="106" height="84" rx="17" fill="#050912"/>
+<rect width="106" height="84" rx="17" fill="url(#shell)" stroke="#647189"/>
+<rect x="18" y="14" width="70" height="6" rx="3" fill="#64b7ff"/>
+<text x="53" y="63" font-weight="bold" font-size="40" text-anchor="middle" fill="white">03</text></g>
+<g transform="translate(1004 336)">
+<rect x="21" y="62" width="64" height="56" rx="6" fill="#9daeb9"/>
+<path stroke="#f9ce81" stroke-width="4" d="M29 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M36 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M43 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M50 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M57 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M64 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M71 94v22"/><path stroke="#f9ce81" stroke-width="4" d="M78 94v22"/>
+<rect y="8" width="106" height="84" rx="17" fill="#050912"/>
+<rect width="106" height="84" rx="17" fill="url(#shell)" stroke="#647189"/>
+<rect x="18" y="14" width="70" height="6" rx="3" fill="#64b7ff"/>
+<text x="53" y="63" font-weight="bold" font-size="40" text-anchor="middle" fill="white">04</text></g>
+</svg>
