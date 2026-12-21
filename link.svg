@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="Arial, sans-serif">
+<defs>
+<linearGradient id="shell" x2=".4" y2="1"><stop stop-color="#455469"/><stop offset="1" stop-color="#192234"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#38475b"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="20" fill="#edf3f7"/>
+<text x="46" y="53" fill="#40546b" font-size="18" letter-spacing="3">ONE STATION   /   PROPOSED SIGNAL PATH</text>
+<g stroke="#257968" fill="none" stroke-width="3">
+<path stroke-dasharray="7 8" d="M205 156H392 M816 156H999"/>
+<path d="M219 147l-14 9 14 9m159-18 14 9-14 9M985 147l14 9-14 9"/>
+<path stroke="#64778c" d="M520 156h153m-14-9 14 9-14 9"/></g>
+<g fill="#17273e">
+<rect x="59" y="107" width="133" height="93" rx="18"/><rect x="73" y="120" width="105" height="40" rx="6" fill="#8df5c0"/><text x="125" y="148" font-family="monospace" font-size="24" text-anchor="middle">01:00</text>
+<circle cx="87" cy="179" r="8" fill="white"/><path d="M112 179h52" stroke="#8df5c0" stroke-width="12"/>
+<rect x="410" y="112" width="84" height="86" rx="13"/><rect x="494" y="135" width="20" height="40" fill="#8594a7"/>
+<text x="452" y="166" fill="white" text-anchor="middle" font-size="34">01</text>
+<path d="M696 121Q700 106 720 108H772Q790 108 795 125L810 188Q808 221 782 198L763 174H728L704 201Q678 218 680 185Z"/>
+<circle cx="714" cy="141" r="13" fill="#8df5c0"/><circle cx="775" cy="141" r="13" fill="#8df5c0"/>
+<rect x="1020" y="137" width="112" height="49" rx="9"/><path d="M1037 137v-30h58l20 30" fill="none" stroke="#17273e" stroke-width="10"/>
+<circle cx="1044" cy="187" r="18"/><circle cx="1109" cy="187" r="18"/></g>
+<g font-size="21" text-anchor="middle" fill="#257968"><text x="297" y="129">Wireless</text><text x="596" y="129">Center jack</text><text x="906" y="129">VEXnet</text></g>
+<g font-weight="bold" font-size="23" text-anchor="middle" fill="#17273e"><text x="125" y="258">Hub</text><text x="453" y="258">Receiver</text><text x="745" y="258">Handheld</text><text x="1075" y="258">Robot</text></g></svg>
