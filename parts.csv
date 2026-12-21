@@ -1,15 +1,17 @@
-id,phase,item,qty,owned,status,unit_usd,source,note
-T01,Bench,Digital multimeter,1,1,required,,,Already available
-T02,Bench,Cat5e patch cable,1,1,optional,,,Use with female breakout only
-T03,Bench,Adafruit 2913 male RJ45 breakout,1,0,required,5.95,https://www.adafruit.com/product/2913,Check clearance before ordering
-T04,Bench,Winford female 8P8C breakout,1,0,alternative,,https://www.winford.com/products/brk8p8c.php,Replaces T03 if housing interferes
-R01,Radio,XIAO nRF52840,2,0,candidate,,https://wiki.seeedstudio.com/XIAO_BLE/,One BLE pair for bench trials
-R02,Radio,XIAO ESP32-C3,2,0,alternative,,https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/,Alternative ESP-NOW pair
-R03,Radio,USB data and power cable,2,0,candidate,,,Confirm board connector
-R04,Radio,Push button,2,0,candidate,,,Simulated mode and start
-R05,Radio,Indicator LED,3,0,candidate,,,Dummy outputs only
-R06,Radio,LED resistor,3,0,candidate,,,Select for LED and supply
-R07,Radio,Breadboard and jumpers,1,0,candidate,,,Reusable bench kit
-P01,Pilot,Hub electronics and enclosure,1,0,candidate,,,Design pending
-P02,Pilot,Numbered receiver assembly,4,0,candidate,,,Includes radio antenna plug interface and shell
-P03,Pilot,Hub power supply,1,0,candidate,,,Battery or USB pending
+id,phase,item,qty,owned,status,unit_usd,source,note,ordered
+T01,Bench,Digital multimeter,1,1,required,,,Already available,0
+T02,Bench,Cat5e patch cable,1,1,optional,,,Use with female breakout only,0
+T03,Bench,Adafruit 2913 male RJ45 breakout,1,0,required,5.95,https://www.adafruit.com/product/2913,Check housing clearance,1
+T04,Bench,Adafruit 2912 female RJ45 breakout,1,0,optional,5.95,https://www.adafruit.com/product/2912,Use with patch cable,1
+T05,Bench,Adafruit 4100 clip leads (6 pack),1,0,optional,2.95,https://www.adafruit.com/product/4100,Temporary connections,1
+R01,Radio,Adafruit 4062 Feather nRF52840 Express,2,0,required,24.95,https://www.adafruit.com/product/4062,USB-powered BLE test pair,2
+R02,Radio,XIAO ESP32-C3,2,0,alternative,,https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/,Alternative ESP-NOW pair,0
+R03,Radio,Micro-USB data cable,2,0,candidate,,,Check existing cables before buying,0
+R04,Radio,Adafruit 1119 buttons (10 pack),1,0,optional,2.50,https://www.adafruit.com/product/1119,Mode and start,1
+R08,Radio,Adafruit 160 piezo buzzer,1,0,optional,1.50,https://www.adafruit.com/product/160,Practice timer sounds,1
+R05,Radio,Indicator LED,3,0,candidate,,,Dummy outputs only,0
+R06,Radio,LED resistor,3,0,candidate,,,Select for LED and supply,0
+R07,Radio,Breadboard and jumpers,1,1,required,,,Check male jumper ends,0
+P01,Pilot,Hub electronics and enclosure,1,0,candidate,,,Design pending,0
+P02,Pilot,Numbered receiver assembly,4,0,candidate,,,Includes radio antenna plug interface and shell,0
+P03,Pilot,Hub power supply,1,0,candidate,,,Battery or USB pending,0
